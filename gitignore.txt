@@ -1,0 +1,15 @@
+.env
+*.pyc
+__pycache__/
+*.log
+data/*.csv
+resume/*.pdf
+.DS_Store
+chromedriver
+.venv/
+venv/
+env/
+*.swp
+*.swo
+.vscode/
+.idea/

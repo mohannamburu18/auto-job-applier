@@ -1,0 +1,27 @@
+# Platform Credentials
+LINKEDIN_EMAIL=your_email@gmail.com
+LINKEDIN_PASSWORD=your_linkedin_password
+
+NAUKRI_EMAIL=your_email@gmail.com
+NAUKRI_PASSWORD=your_naukri_password
+
+INSTAHYRE_EMAIL=your_email@gmail.com
+INSTAHYRE_PASSWORD=your_instahyre_password
+
+# Email Configuration
+SENDER_EMAIL=your_email@gmail.com
+SENDER_PASSWORD=your_gmail_app_password
+RECEIVER_EMAIL=your_email@gmail.com
+
+# AI API Key
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Job Preferences
+MIN_SALARY=600000
+MIN_STIPEND=25000
+JOB_ROLES=Software Engineer,ML Engineer,Python Developer,Full Stack Developer
+LOCATIONS=Remote,Bangalore,Hyderabad,Chennai,Pune,Mumbai
+
+# Application Settings
+MAX_APPLICATIONS_PER_DAY=50
+DELAY_BETWEEN_APPS=10
